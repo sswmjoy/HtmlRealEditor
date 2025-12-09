@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Local HTML Editor",
+  "version": "1.0",
+  "description": "Visualize and edit local HTML files directly in Chrome and save changes.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "file:///*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["file:///*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
